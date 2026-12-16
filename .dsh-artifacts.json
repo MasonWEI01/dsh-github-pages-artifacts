@@ -3,15 +3,15 @@
   "artifacts": {
     "ccbs4010-macroeconomics-study-guide": {
       "id": "ccbs4010-macroeconomics-study-guide",
-      "title": "CCBS4010 宏觀經濟學溫習手冊",
+      "title": "CCBS4010 Macroeconomics Study Guide — 宏觀經濟學溫習手冊",
       "kind": "html",
       "createdAt": "2026-12-16T04:46:24.227Z",
-      "updatedAt": "2026-12-16T04:46:24.227Z",
-      "rev": 1,
+      "updatedAt": "2026-12-16T19:02:39.661Z",
+      "rev": 2,
       "files": [
         "index.html"
       ],
-      "description": "CCBS4010 宏觀經濟學溫習手冊：17 章課件精讀、公式圖表與 Assignment 1/2 詳解，支援中英切換。"
+      "description": "CCBS4010 宏觀經濟學溫習手冊：17 章課件精讀、LaTeX 公式、全部課件圖表（含 Topic 4）與 Assignment 1 & 2 參考解答。"
     },
     "ifm-information-management-revision-o7dpck": {
       "id": "ifm-information-management-revision-o7dpck",
