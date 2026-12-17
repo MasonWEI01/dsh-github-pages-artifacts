@@ -4863,7 +4863,7 @@ body.lang-en .i-zh{display:none!important}
       pre=num+(num?'' :'')+pre;
       h.innerHTML='';
       var z=document.createElement('span'); z.className='i-zh'; z.textContent=pre;
-      var e=document.createElement('span'); e.className='i-en'; e.textContent=num+post;
+      var e=document.createElement('span'); e.className='i-en'; e.textContent=post;
       h.appendChild(z); h.appendChild(e);
     });
     sec.querySelectorAll('.zh,.en').forEach(function(el){
