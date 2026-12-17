@@ -3,15 +3,15 @@
   "artifacts": {
     "ccbs4010-macroeconomics-study-guide": {
       "id": "ccbs4010-macroeconomics-study-guide",
-      "title": "CCBS4010 Macroeconomics · Study Guide 溫習手冊",
+      "title": "CCBS4010 宏觀經濟學溫習手冊",
       "kind": "html",
       "createdAt": "2026-12-16T04:46:24.227Z",
-      "updatedAt": "2026-12-17T09:41:52.248Z",
-      "rev": 7,
+      "updatedAt": "2026-12-17T10:06:30.946Z",
+      "rev": 8,
       "files": [
         "index.html"
       ],
-      "description": "CCBS4010 宏觀經濟學溫習手冊：17 章課件精讀 + Assignment 1–2 逐步解答（LaTeX、圖表、考試技巧）"
+      "description": "CCBS4010 宏觀經濟學溫習手冊：17 章、圖表、LaTeX 公式、Assignment 1&2 詳解。本次更新：移除超綱內容（T5B 支出乘數、5C 自學財政乘數、3B 控制精度、6C/7A/7B 延伸），章節重新編號。"
     },
     "ifm-information-management-revision-o7dpck": {
       "id": "ifm-information-management-revision-o7dpck",
